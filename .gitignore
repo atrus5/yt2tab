@@ -1,0 +1,11 @@
+.venv/
+work/
+out/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# local test audio (not in git)
+samples/
