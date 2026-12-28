@@ -157,7 +157,7 @@ def run_pipeline(options: Options, progress: Progress = _default_progress) -> di
     grid = build_grid(
         audio.audio_path,
         duration=audio.duration,
-        bpm=options.bpl,
+        bpm=options.bpm,
         beats_per_bar=options.beats_per_bar,
         subdivision=options.subdivision,
         anchor=first_onset,
