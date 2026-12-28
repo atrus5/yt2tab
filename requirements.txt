@@ -1,0 +1,16 @@
+# Runtime dependencies for yt2tab (install torch CPU first, see setup.sh / README).
+# basic-pitch is installed separately with --no-deps (see setup.sh).
+demucs==4.1.0
+librosa==0.11.0
+soundfile==0.14.0
+mir_eval==0.8.2
+pretty_midi==0.2.11.post0
+onnxruntime==1.32.0
+PyGuitarPro==0.11
+music21==10.5.3
+yt-dlp==2026.12.12
+torchlibrosa==0.1.0
+resampy==0.4.2
+scikit-learn==1.10.0
+tqdm==4.70.2
+importlib_resources==7.1.0
