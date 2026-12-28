@@ -11,7 +11,8 @@ from pathlib import Path
 from typing import Callable
 
 from .download import is_url, prepare_audio, sanitize_name
-from .export import write_ascii_tab, write_gp5, write_midi, write_musicxml
+from .export import write_ascii_tab, write_midi, write_musicxml
+from .export_gp5 import write_gp5
 from .fretboard import assign_frets
 from .models import Grid, PlacedNote, TabScore, parse_tuning, tuning_display_names
 from .rhythm import build_grid, quantize_notes
@@ -156,7 +157,7 @@ def run_pipeline(options: Options, progress: Progress = _default_progress) -> di
     grid = build_grid(
         audio.audio_path,
         duration=audio.duration,
-        bpm=options.bpm,
+        bpm=options.bpl,
         beats_per_bar=options.beats_per_bar,
         subdivision=options.subdivision,
         anchor=first_onset,
